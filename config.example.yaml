@@ -1,0 +1,57 @@
+browser:
+  mode: cdp
+  cdp_port: 9222
+  headless: false
+  user_data_dir: user_data
+  channel: chrome
+login:
+  wait_timeout: 300
+  check_interval: 2
+search:
+  keyword: ai agent
+  city: 全国
+  salary: 5-10K
+  experience: 1-3年
+  degree: 本科
+apply:
+  greeting: 您好，我对该职位很感兴趣，期待与您进一步沟通。
+  blacklist:
+  - 外包
+  - 培训
+  - 保险
+  daily_limit: 50
+  delay_min: 5
+  delay_max: 15
+reply:
+  poll_interval: 180
+  salary_expectation: 5-10K
+  resume_attachment: resume.pdf
+  templates:
+    resume: 您好，这是我的简历，请查收。
+    salary: 我的期望薪资是 {salary}，具体可进一步沟通。
+    interview: 好的，请问您方便安排什么时间面试？也可以把详细信息发我邮箱。
+    fallback: 收到，感谢您的关注，我会尽快回复。
+  keywords:
+    resume:
+    - 简历
+    - 附件
+    - 履历
+    - 发个简历
+    salary:
+    - 薪资
+    - 薪酬
+    - 期望
+    - 待遇
+    - 工资
+    interview:
+    - 面试
+    - 邀约
+    - 面谈
+    - 约个时间
+    - 方便聊
+llm:
+  enabled: true
+  base_url: http://172.16.36.32:28180/v1
+  api_key: ""
+  model: deepseek-v4-pro
+  timeout: 60

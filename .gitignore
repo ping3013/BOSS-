@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 浏览器持久化登录态
+user_data/
+
+# 本地记录与数据
+data/
+*.db
+*.sqlite
+
+# 简历附件等本地文件
+resume.pdf
+
+# 含真实 API Key 的本地配置（模板见 config.example.yaml）
+config.yaml
+
+# IDE
+.idea/
